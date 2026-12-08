@@ -121,34 +121,54 @@ public class SmallLogFenceBlock extends Block {
         for (Direction side : Direction.Plane.HORIZONTAL) {
             state = state.setValue(property(side), connects(context.getLevel(), context.getClickedPos(), side));
         }
-        return withPost(state, context.getLevel().getBlockState(context.getClickedPos().above()));
+        return withPost(state, context.getLevel(), context.getClickedPos());
     }
 
     @Override
     protected BlockState updateShape(BlockState state, LevelReader level, ScheduledTickAccess ticks, BlockPos pos,
                                      Direction direction, BlockPos neighborPos, BlockState neighbor, RandomSource random) {
-        if (direction == Direction.UP) {
-            return withPost(state, neighbor);
-        } else if (direction == Direction.DOWN) {
-            return state;
+        if (direction.getAxis().isHorizontal()) {
+            state = state.setValue(property(direction), connects(level, pos, direction));
         }
-        return withPost(state.setValue(property(direction), connects(level, pos, direction)), level.getBlockState(pos.above()));
+        return withPost(state, level, pos);
     }
 
+    /** how far up or down a post is followed through stacked log fences */
+    private static final int REACH = 32;
+
     /**
-     * The upright log stands unless the fence runs straight through, and even then, as on a wall, when
-     * something stands on it that needs a post: a log fence post, a fence, or what keeps a wall's post
-     * (torches, lanterns, signs, ...).
+     * The upright log stands unless the fence runs straight through. Even then it stands where a post
+     * goes on through it: one from below (a log fence below that has its own post, or a fence or wall
+     * below), or, as on a wall, something on it that needs a post (a log fence above that has its own
+     * post, a fence, or what keeps a wall's post: torches, lanterns, signs, ...). A log fence only passes
+     * on a post that comes from its own shape or from further along the same way, so two straight runs
+     * stacked into a rail fence stay rails, and a post never holds itself up through the fence on it.
      */
-    private static BlockState withPost(BlockState state, BlockState above) {
-        if ((above.getBlock() instanceof SmallLogFenceBlock && above.getValue(UP))
-            || above.is(BlockTags.FENCES) || above.is(BlockTags.WALL_POST_OVERRIDE)) {
-            return state.setValue(UP, true);
+    private static BlockState withPost(BlockState state, LevelReader level, BlockPos pos) {
+        return state.setValue(UP, !straight(state) || postFrom(level, pos, Direction.DOWN) || postFrom(level, pos, Direction.UP));
+    }
+
+    private static boolean postFrom(LevelReader level, BlockPos pos, Direction way) {
+        BlockPos at = pos;
+        for (int i = 0; i < REACH; i++) {
+            at = at.relative(way);
+            BlockState next = level.getBlockState(at);
+            if (!(next.getBlock() instanceof SmallLogFenceBlock)) {
+                return way == Direction.DOWN ? next.is(BlockTags.FENCES) || next.is(BlockTags.WALLS)
+                    : next.is(BlockTags.FENCES) || next.is(BlockTags.WALL_POST_OVERRIDE);
+            }
+            if (!straight(next)) {
+                return true;
+            }
         }
+        return false;
+    }
+
+    /** a log fence that runs straight through, north to south or east to west, and joins nothing else */
+    private static boolean straight(BlockState state) {
         boolean ns = state.getValue(NORTH) && state.getValue(SOUTH), ew = state.getValue(EAST) && state.getValue(WEST);
-        boolean straight = (ns && !state.getValue(EAST) && !state.getValue(WEST))
+        return (ns && !state.getValue(EAST) && !state.getValue(WEST))
             || (ew && !state.getValue(NORTH) && !state.getValue(SOUTH));
-        return state.setValue(UP, !straight);
     }
 
     private static boolean connects(BlockGetter level, BlockPos pos, Direction side) {

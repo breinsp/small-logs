@@ -288,7 +288,8 @@ def sod_parts(boxes, risers, gable=False):
 
     filler: bark filling the notches between the round logs and the block's sides where a notch reaches
     two sides (say the bottom and the front): two roof rows touch only along an edge, and there such a
-    notch would be a slit to the sky. Notches open to one side only stay: the grooves between logs.
+    notch would be a slit to the sky, or where it opens to the bottom (see below). Other notches open to
+    one side only stay: the grooves between logs.
     """
     solid = {(x, y, z) for x0, y0, z0, x1, y1, z1 in boxes
              for x in range(x0, x1) for y in range(y0, y1) for z in range(z0, z1)}
@@ -342,7 +343,9 @@ def sod_parts(boxes, risers, gable=False):
                     todo.append(q)
                 elif open_inside(q):
                     sides.add("step")  # the open space over the lower step of a stair
-        if len(sides) > 1:
+        # A groove in the bottom face is filled too: the block counts as solid there, so the block
+        # below leaves out its top face, and through the groove you would see through the ground.
+        if len(sides) > 1 or "down" in sides:
             filler |= set(component)
     return merged(grass), logs, merged(filler)
 
@@ -519,7 +522,7 @@ def sod_files(files, names, axe):
                 tufts["display"] = display
             files[blocks + f"{name}_tufts_{i}.json"] = tufts
 
-    shape("sod_roof", [(0, 0, 0, 16, 16, 16)], smooth=False, ends=True)
+    shape("sod_roof", [(0, 0, 0, 16, 16, 16)], smooth=False, ends=True, gable=True)
     shape("sod_roof_slab", [(0, 0, 0, 16, 8, 16)], ends=True)
     shape("sod_roof_slab_top", flipped([(0, 0, 0, 16, 8, 16)]), ends=True)
     for suffix, boxes in STAIR_BOXES.items():
@@ -576,11 +579,22 @@ def sod_files(files, names, axe):
             parts.append({"when": {**when, state: "true"}, "apply": end})
         return parts
 
+    def full_block(when, y):
+        """The full block (or double slab). At the end of its row (a gable) its lower row of logs runs
+        along the gable, continuing the logs of the gable wall below, as on the stairs."""
+        parts = both(when, "sod_roof", y, {**when, "low_end": "false", "high_end": "false"})
+        gable = {"model": f"{MOD}:block/sod_roof_gable"}
+        if y:
+            gable["y"] = y
+        parts.insert(1, {"when": {"OR": [{**when, "low_end": "true"}, {**when, "high_end": "true"}]}, "apply": gable})
+        return parts
+
     slab, full = [], []
     for axis, y in (("z", 0), ("x", 90)):  # the models have their logs along z
         for kind, model in (("bottom", "sod_roof_slab"), ("top", "sod_roof_slab_top"), ("double", "sod_roof")):
-            slab += both({"type": kind, "axis": axis}, model, y) + log_ends({"type": kind, "axis": axis}, model, axis, y)
-        full += both({"axis": axis}, "sod_roof", y) + log_ends({"axis": axis}, "sod_roof", axis, y)
+            turf = full_block({"type": kind, "axis": axis}, y) if kind == "double" else both({"type": kind, "axis": axis}, model, y)
+            slab += turf + log_ends({"type": kind, "axis": axis}, model, axis, y)
+        full += full_block({"axis": axis}, y) + log_ends({"axis": axis}, "sod_roof", axis, y)
     files[f"assets/{MOD}/blockstates/sod_roof_slab.json"] = {"multipart": slab}
     files[f"assets/{MOD}/blockstates/sod_roof.json"] = {"multipart": full}
 
