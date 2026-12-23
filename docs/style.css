@@ -1,0 +1,139 @@
+:root {
+  --fog: #e3ebf2;
+  --sky: #c4d6ea;
+  --bark: #2a1b0e;
+  --bark-soft: #5a4634;
+  --wood: #8d6b3f;
+  --turf: #3f6a35;
+  --night: #0c0e14;
+  --lantern: #f4b254;
+  --slab: Rockwell, "Rockwell Nova", "Roboto Slab", "Sitka Heading", "DejaVu Serif", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--fog);
+  color: var(--bark);
+  font: 1.0625rem/1.6 system-ui, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--turf); text-underline-offset: .18em; }
+a:focus-visible, input:focus-visible ~ .times label { outline: 3px solid var(--lantern); outline-offset: 3px; }
+
+h1, h2, h3 { font-family: var(--slab); line-height: 1.1; text-wrap: balance; }
+h2 { margin: 0 0 .5em; font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.5rem); }
+p { margin: 0 0 1em; text-wrap: pretty; }
+
+.button {
+  display: inline-block;
+  padding: .7em 1.25em .85em;
+  background: var(--bark);
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+  box-shadow: inset 0 -5px 0 rgb(0 0 0 / .4), inset 0 2px 0 rgb(255 255 255 / .16);
+}
+.button:hover { background: #40291a; }
+.button:active { padding: .8em 1.25em .75em; box-shadow: inset 0 3px 0 rgb(0 0 0 / .4); }
+
+/* --- the cabin, at three times of the day --- */
+.hero { position: relative; color: #fff; }
+.hero > input { position: absolute; opacity: 0; pointer-events: none; }
+.views { position: relative; overflow: hidden; background: var(--sky); }
+.views img { width: 100%; height: min(56.25vw, 94vh); min-height: 34rem; object-fit: cover; object-position: 50% 80%; }
+.views::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgb(9 15 9 / .82), rgb(9 15 9 / .5) 26%, transparent 46%); }
+.views .evening, .views .night { position: absolute; inset: 0; opacity: 0; transition: opacity .7s; }
+#evening:checked ~ .views .evening, #night:checked ~ .views .night { opacity: 1; }
+
+.title { position: absolute; top: clamp(1.5rem, 5vw, 4.5rem); left: clamp(1.25rem, 5vw, 5rem); max-width: 25rem; }
+.title h1 { margin: 0 0 .12em; font-size: clamp(3rem, 1.6rem + 5.6vw, 6.25rem); letter-spacing: -.025em; line-height: .95; }
+.title p { font-size: 1.2rem; line-height: 1.45; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75em 1.5em; }
+.title .actions { font-size: 1.0625rem; }
+.quiet { color: inherit; font-weight: 600; }
+.title .button { background: var(--lantern); color: var(--bark); }
+.title .button:hover { background: #ffc673; }
+
+.times { position: absolute; right: clamp(1.25rem, 5vw, 5rem); bottom: clamp(1.25rem, 3vw, 2.5rem); display: flex; }
+.times label {
+  padding: .5em 1em .6em; cursor: pointer; background: rgb(20 14 8 / .72); color: #fff; font-weight: 600;
+  box-shadow: inset 0 -4px 0 rgb(0 0 0 / .35);
+}
+.times label:hover { background: rgb(20 14 8 / .9); }
+#day:checked ~ .times [for=day], #evening:checked ~ .times [for=evening], #night:checked ~ .times [for=night] {
+  background: var(--lantern); color: var(--bark);
+}
+
+/* a course of small logs, seen from the end */
+.ends { height: 48px; background: #140c06 url(ends.svg) 0 0 / 48px 48px repeat-x; image-rendering: pixelated; }
+
+main { max-width: 78rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 3rem); }
+.lead { max-width: 46rem; margin: clamp(3rem, 7vw, 6rem) 0; font: 500 clamp(1.3rem, 1rem + 1.2vw, 1.75rem)/1.45 var(--slab); }
+
+.feature { display: grid; gap: 1.5rem clamp(1.5rem, 4vw, 4rem); align-items: center; margin: 0 0 clamp(3.5rem, 8vw, 7rem); }
+.feature p { max-width: 34rem; color: var(--bark-soft); }
+@media (min-width: 52rem) {
+  .feature { grid-template-columns: 3fr 2fr; }
+  .feature.flip { grid-template-columns: 2fr 3fr; }
+  .feature.flip > a { order: 2; }
+  .feature.wide { grid-template-columns: 1fr; }
+  .feature.wide > div { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; align-items: baseline; }
+}
+
+.woods { margin-bottom: clamp(3.5rem, 8vw, 7rem); }
+.woods p { max-width: 46rem; color: var(--bark-soft); }
+.woods a { display: block; margin-top: 2rem; }
+
+/* --- recipes, on the crafting grid --- */
+.recipes > p { max-width: 40rem; color: var(--bark-soft); }
+.recipes ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); gap: 2.5rem 2rem; margin: 2.5rem 0 clamp(4rem, 9vw, 8rem); padding: 0; list-style: none; }
+.recipes li { display: grid; grid-template-rows: 11.5rem auto 1fr; }
+.recipes h3 { margin: 1rem 0 .25rem; font-size: 1.25rem; }
+.recipes li p { margin: 0; color: var(--bark-soft); }
+.craft, .cut { display: flex; align-items: center; justify-content: center; gap: .9rem; background: #c6c6c6; box-shadow: inset 3px 3px 0 #fff, inset -3px -3px 0 #6b6b6b; }
+.recipes i { position: relative; display: grid; place-items: center; width: 44px; height: 44px; background: #8b8b8b; box-shadow: inset 2px 2px 0 #373737, inset -2px -2px 0 #fff; }
+.recipes i img { width: 34px; height: 34px; }
+.recipes i b { position: absolute; right: 4px; bottom: 0; color: #fff; font: 700 1.05rem/1.2 ui-monospace, Consolas, monospace; text-shadow: 2px 2px 0 #3f3f3f; }
+.grid { display: grid; grid-template-columns: repeat(3, 44px); }
+.grid.two { grid-template-columns: repeat(2, 44px); }
+.arrow { width: 30px; height: 22px; background: #8b8b8b; clip-path: polygon(0 36%, 55% 36%, 55% 0, 100% 50%, 55% 100%, 55% 64%, 0 64%); }
+.cut .tool { width: 56px; height: 56px; }
+
+/* --- the porch at night --- */
+.porch { position: relative; background: var(--night); color: #f3ede2; }
+.porch > img { width: 100%; }
+.install { padding: 2rem clamp(1.25rem, 5vw, 5rem) 3rem; }
+.install ol { margin: 0 0 1.25em; padding-left: 1.3em; }
+.install li { margin-bottom: .4em; }
+.install a:not(.button) { color: var(--lantern); }
+.install .button { background: var(--lantern); color: var(--bark); }
+.install .button:hover { background: #ffc673; }
+.install code { font-size: .95em; }
+@media (min-width: 62rem) {
+  .porch > img { height: min(56.25vw, 100vh); object-fit: cover; object-position: 0 60%; }
+  .porch::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 52%, rgb(8 9 14 / .9) 74%); }
+  .install { position: absolute; z-index: 1; top: 50%; right: clamp(2rem, 5vw, 5rem); width: 25rem; padding: 0; transform: translateY(-50%); }
+}
+
+footer { padding: 2rem clamp(1.25rem, 5vw, 5rem) 3rem; background: var(--night); color: #a9a69f; font-size: .95rem; }
+footer p { max-width: 46rem; margin: 0 0 .5em; }
+footer a { color: #ded8cc; }
+
+/* on a narrow screen the words stand above the picture, not on it */
+@media (max-width: 52rem) {
+  .hero { display: flex; flex-direction: column; background: var(--bark); }
+  .views::after { display: none; }
+  .title { position: static; order: -1; max-width: none; padding: 2rem 1.25rem 1.5rem; }
+  .title p:last-child { margin: 0; }
+  .views img { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
+  .times { right: 1.25rem; bottom: 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .views img { transition: none; }
+}
