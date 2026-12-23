@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_log_z_3",
+ "textures": {
+  "end": "minecraft:block/mangrove_log_top",
+  "side": "minecraft:block/mangrove_log"
+ }
+}

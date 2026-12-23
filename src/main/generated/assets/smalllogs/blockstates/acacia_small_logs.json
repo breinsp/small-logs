@@ -1,0 +1,146 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "corner": "none",
+    "axis": "x"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs",
+    "x": 90,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "corner": "none",
+    "axis": "y"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs"
+   }
+  },
+  {
+   "when": {
+    "corner": "none",
+    "axis": "z"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "corner": "junction"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_corner"
+   }
+  },
+  {
+   "when": {
+    "corner": "north_east"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_corner_north_east"
+   }
+  },
+  {
+   "when": {
+    "corner": "north_west"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_corner_north_west"
+   }
+  },
+  {
+   "when": {
+    "corner": "south_east"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_corner_south_east"
+   }
+  },
+  {
+   "when": {
+    "corner": "south_west"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_corner_south_west"
+   }
+  },
+  {
+   "when": {
+    "corner": "north_east",
+    "x_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_x_east_north"
+   }
+  },
+  {
+   "when": {
+    "corner": "south_east",
+    "x_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_x_east_south"
+   }
+  },
+  {
+   "when": {
+    "corner": "north_west",
+    "x_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_x_west_north"
+   }
+  },
+  {
+   "when": {
+    "corner": "south_west",
+    "x_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_x_west_south"
+   }
+  },
+  {
+   "when": {
+    "corner": "north_east",
+    "z_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_z_north_east"
+   }
+  },
+  {
+   "when": {
+    "corner": "north_west",
+    "z_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_z_north_west"
+   }
+  },
+  {
+   "when": {
+    "corner": "south_east",
+    "z_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_z_south_east"
+   }
+  },
+  {
+   "when": {
+    "corner": "south_west",
+    "z_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/acacia_small_logs_end_z_south_west"
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "minecraft:acacia_log",
+ "result": {
+  "count": 4,
+  "id": "smalllogs:acacia_small_log"
+ }
+}

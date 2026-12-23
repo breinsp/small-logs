@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "smalllogs:scorched_small_log"
+ },
+ "pattern": [
+  "###"
+ ],
+ "result": {
+  "count": 3,
+  "id": "smalllogs:scorched_small_log_fence"
+ },
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:all_mods_loaded",
+   "values": [
+    "graveyard"
+   ]
+  }
+ ]
+}

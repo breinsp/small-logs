@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "#": "smalllogs:cherry_small_log"
+ },
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "result": {
+  "count": 1,
+  "id": "smalllogs:cherry_small_logs"
+ }
+}

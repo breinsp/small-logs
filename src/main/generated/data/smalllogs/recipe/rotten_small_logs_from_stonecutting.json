@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "betterarcheology:rotten_log",
+ "result": {
+  "count": 1,
+  "id": "smalllogs:rotten_small_logs"
+ },
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:all_mods_loaded",
+   "values": [
+    "betterarcheology"
+   ]
+  }
+ ]
+}

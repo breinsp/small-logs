@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_logs_end_x_east_south",
+ "textures": {
+  "end": "minecraft:block/birch_log_top",
+  "side": "minecraft:block/birch_log"
+ }
+}

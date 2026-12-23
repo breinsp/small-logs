@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_log_fence_side",
+ "textures": {
+  "end": "minecraft:block/crimson_stem_top",
+  "side": "minecraft:block/crimson_stem"
+ }
+}

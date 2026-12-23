@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_logs_end_x_west_north",
+ "textures": {
+  "end": "minecraft:block/stripped_warped_stem_top",
+  "side": "minecraft:block/stripped_warped_stem"
+ }
+}

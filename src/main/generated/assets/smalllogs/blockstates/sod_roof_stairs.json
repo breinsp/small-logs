@@ -1,0 +1,1583 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "false",
+    "right_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "facing": "east",
+      "half": "bottom",
+      "shape": "straight",
+      "left_end": "true"
+     },
+     {
+      "facing": "east",
+      "half": "bottom",
+      "shape": "straight",
+      "right_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_gable"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_top"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_left"
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "half": "bottom",
+    "shape": "straight",
+    "right_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_right"
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "false",
+    "right_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "facing": "south",
+      "half": "bottom",
+      "shape": "straight",
+      "left_end": "true"
+     },
+     {
+      "facing": "south",
+      "half": "bottom",
+      "shape": "straight",
+      "right_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_gable",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer"
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner"
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_top",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top"
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top"
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_left",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "half": "bottom",
+    "shape": "straight",
+    "right_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_right",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "false",
+    "right_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "facing": "west",
+      "half": "bottom",
+      "shape": "straight",
+      "left_end": "true"
+     },
+     {
+      "facing": "west",
+      "half": "bottom",
+      "shape": "straight",
+      "right_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_gable",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_top",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_left",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "half": "bottom",
+    "shape": "straight",
+    "right_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_right",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "false",
+    "right_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "facing": "north",
+      "half": "bottom",
+      "shape": "straight",
+      "left_end": "true"
+     },
+     {
+      "facing": "north",
+      "half": "bottom",
+      "shape": "straight",
+      "right_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_gable",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_top",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "straight"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_top_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "outer_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_outer_top",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "outer_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_outer_top_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "inner_right"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2",
+     "y": 270
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_inner_top",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "top",
+    "shape": "inner_left"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_0",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_1",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_2",
+     "y": 180
+    },
+    {
+     "model": "smalllogs:block/sod_roof_stairs_inner_top_tufts_3",
+     "y": 180
+    }
+   ]
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "straight",
+    "left_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_left",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "half": "bottom",
+    "shape": "straight",
+    "right_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_stairs_end_right",
+    "y": 270
+   }
+  }
+ ]
+}

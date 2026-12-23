@@ -1,0 +1,338 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "#side"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    6,
+    4
+   ],
+   "to": [
+    16,
+    10,
+    12
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      4,
+      0,
+      12,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "up": {
+     "uv": [
+      4,
+      0,
+      12,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "north": {
+     "uv": [
+      6,
+      0,
+      10,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      6,
+      0,
+      10,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      0,
+      4,
+      16,
+      12
+     ],
+     "texture": "#end",
+     "cullface": "west"
+    },
+    "east": {
+     "uv": [
+      0,
+      4,
+      16,
+      12
+     ],
+     "texture": "#end",
+     "cullface": "east"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    5,
+    5
+   ],
+   "to": [
+    16,
+    6,
+    11
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      5,
+      0,
+      11,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "north": {
+     "uv": [
+      5,
+      0,
+      6,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      5,
+      0,
+      6,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      2,
+      12,
+      14,
+      14
+     ],
+     "texture": "#end",
+     "cullface": "west"
+    },
+    "east": {
+     "uv": [
+      2,
+      12,
+      14,
+      14
+     ],
+     "texture": "#end",
+     "cullface": "east"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10,
+    5
+   ],
+   "to": [
+    16,
+    11,
+    11
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      5,
+      0,
+      11,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "north": {
+     "uv": [
+      10,
+      0,
+      11,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      10,
+      0,
+      11,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      2,
+      2,
+      14,
+      4
+     ],
+     "texture": "#end",
+     "cullface": "west"
+    },
+    "east": {
+     "uv": [
+      2,
+      2,
+      14,
+      4
+     ],
+     "texture": "#end",
+     "cullface": "east"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    4,
+    6
+   ],
+   "to": [
+    16,
+    5,
+    10
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      6,
+      0,
+      10,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "north": {
+     "uv": [
+      4,
+      0,
+      5,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      4,
+      0,
+      5,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#end",
+     "cullface": "west"
+    },
+    "east": {
+     "uv": [
+      4,
+      14,
+      12,
+      16
+     ],
+     "texture": "#end",
+     "cullface": "east"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    6
+   ],
+   "to": [
+    16,
+    12,
+    10
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      6,
+      0,
+      10,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "north": {
+     "uv": [
+      11,
+      0,
+      12,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "south": {
+     "uv": [
+      11,
+      0,
+      12,
+      16
+     ],
+     "texture": "#side",
+     "rotation": 90
+    },
+    "west": {
+     "uv": [
+      4,
+      0,
+      12,
+      2
+     ],
+     "texture": "#end",
+     "cullface": "west"
+    },
+    "east": {
+     "uv": [
+      4,
+      0,
+      12,
+      2
+     ],
+     "texture": "#end",
+     "cullface": "east"
+    }
+   }
+  }
+ ]
+}

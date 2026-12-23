@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "minecraft:stripped_cherry_log",
+ "result": {
+  "count": 4,
+  "id": "smalllogs:stripped_cherry_small_log"
+ }
+}

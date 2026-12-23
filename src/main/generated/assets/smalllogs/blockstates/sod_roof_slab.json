@@ -1,0 +1,362 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "z"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab"
+   }
+  },
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "z"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "z",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_end_left"
+   }
+  },
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "z",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_end_right"
+   }
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "z"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_top"
+   }
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "z"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "z",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_top_end_left"
+   }
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "z",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_top_end_right"
+   }
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "z",
+    "low_end": "false",
+    "high_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "type": "double",
+      "axis": "z",
+      "low_end": "true"
+     },
+     {
+      "type": "double",
+      "axis": "z",
+      "high_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_gable"
+   }
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "z"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "z",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_left"
+   }
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "z",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_right"
+   }
+  },
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "x"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "x"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "x",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_end_right",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "bottom",
+    "axis": "x",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_end_left",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "x"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_top",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "x"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_slab_top_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "x",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_top_end_right",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "top",
+    "axis": "x",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_slab_top_end_left",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "x",
+    "low_end": "false",
+    "high_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "type": "double",
+      "axis": "x",
+      "low_end": "true"
+     },
+     {
+      "type": "double",
+      "axis": "x",
+      "high_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_gable",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "x"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "x",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_right",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "type": "double",
+    "axis": "x",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_left",
+    "y": 90
+   }
+  }
+ ]
+}

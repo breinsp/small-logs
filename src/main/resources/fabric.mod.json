@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
   "id": "smalllogs",
-  "version": "0.1.0",
+  "version": "${version}",
   "name": "Small Logs",
   "description": "For log cabins: full blocks of four half-size logs for every wood, plain and stripped, that form interlocking corners (cut from a log at the stonecutter), and a sod roof of small logs under turf.",
+  "authors": [
+    "breinsp"
+  ],
+  "contact": {
+    "homepage": "https://breinsp.github.io/small-logs/",
+    "sources": "https://github.com/breinsp/small-logs",
+    "issues": "https://github.com/breinsp/small-logs/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/smalllogs/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [

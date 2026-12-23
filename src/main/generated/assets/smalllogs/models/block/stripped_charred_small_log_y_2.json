@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_log_y_2",
+ "textures": {
+  "end": "graveyard:block/stripped_charred_log_top",
+  "side": "graveyard:block/stripped_charred_log"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_logs_corner_south_west",
+ "textures": {
+  "end": "minecraft:block/stripped_jungle_log_top",
+  "side": "minecraft:block/stripped_jungle_log"
+ }
+}

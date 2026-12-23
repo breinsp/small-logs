@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_logs_corner",
+ "textures": {
+  "end": "minecraft:block/pale_oak_log_top",
+  "side": "minecraft:block/pale_oak_log"
+ }
+}

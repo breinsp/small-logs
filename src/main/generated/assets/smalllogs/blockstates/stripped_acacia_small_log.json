@@ -1,0 +1,112 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "axis": "x",
+    "log_0": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_x_0"
+   }
+  },
+  {
+   "when": {
+    "axis": "x",
+    "log_1": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_x_1"
+   }
+  },
+  {
+   "when": {
+    "axis": "x",
+    "log_2": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_x_2"
+   }
+  },
+  {
+   "when": {
+    "axis": "x",
+    "log_3": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_x_3"
+   }
+  },
+  {
+   "when": {
+    "axis": "y",
+    "log_0": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_y_0"
+   }
+  },
+  {
+   "when": {
+    "axis": "y",
+    "log_1": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_y_1"
+   }
+  },
+  {
+   "when": {
+    "axis": "y",
+    "log_2": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_y_2"
+   }
+  },
+  {
+   "when": {
+    "axis": "y",
+    "log_3": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_y_3"
+   }
+  },
+  {
+   "when": {
+    "axis": "z",
+    "log_0": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_z_0"
+   }
+  },
+  {
+   "when": {
+    "axis": "z",
+    "log_1": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_z_1"
+   }
+  },
+  {
+   "when": {
+    "axis": "z",
+    "log_2": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_z_2"
+   }
+  },
+  {
+   "when": {
+    "axis": "z",
+    "log_3": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/stripped_acacia_small_log_z_3"
+   }
+  }
+ ]
+}

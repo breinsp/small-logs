@@ -29,7 +29,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  *
  * LOG_0..LOG_3 say which quarters hold a log, at (a, b) = (0, 0), (8, 0), (0, 8), (8, 8) pixels across
  * the log, a and b being y and z for AXIS x, x and z for y, x and y for z: as in SmallLogsBlock.log and
- * ORIGINS in tools/build_smalllogs.py.
+ * ORIGINS in tools/generate_resources.py.
  */
 public class SingleLogBlock extends Block {
     public static final MapCodec<SingleLogBlock> CODEC = simpleCodec(SingleLogBlock::new);

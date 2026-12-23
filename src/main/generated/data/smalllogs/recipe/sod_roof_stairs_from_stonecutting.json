@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "smalllogs:sod_roof",
+ "result": {
+  "count": 1,
+  "id": "smalllogs:sod_roof_stairs"
+ }
+}

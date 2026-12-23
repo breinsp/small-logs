@@ -39,7 +39,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class SmallLogsBlock extends RotatedPillarBlock {
     /**
      * One log, 8 by 8 pixels, as five boxes {a1, a2, b1, b2}: a full-length core and two steps on
-     * each side, which round off the corners. The same numbers are in tools/build_smalllogs.py.
+     * each side, which round off the corners. The same numbers are in tools/generate_resources.py.
      */
     static final int[][] LOG_PARTS = {
         {2, 6, 0, 8},
@@ -239,7 +239,7 @@ public class SmallLogsBlock extends RotatedPillarBlock {
     /**
      * An L corner: in each course the outer log runs through, and the inner log of each wall turns the
      * corner (two half-length logs meeting in the inner quarter). Same as corner_boxes in
-     * tools/build_smalllogs.py.
+     * tools/generate_resources.py.
      */
     private static VoxelShape lCorner(Corner c) {
         int zOut = c.z == Direction.NORTH ? 0 : 8, xOut = c.x == Direction.EAST ? 8 : 0;

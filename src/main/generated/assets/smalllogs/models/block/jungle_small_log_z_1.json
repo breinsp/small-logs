@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_log_z_1",
+ "textures": {
+  "end": "minecraft:block/jungle_log_top",
+  "side": "minecraft:block/jungle_log"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "S": "minecraft:wheat_seeds",
+  "D": "minecraft:dirt",
+  "L": "#smalllogs:small_logs"
+ },
+ "pattern": [
+  "S",
+  "D",
+  "L"
+ ],
+ "result": {
+  "count": 2,
+  "id": "smalllogs:sod_roof"
+ }
+}

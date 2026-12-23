@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_logs_end_z_south_east",
+ "textures": {
+  "end": "minecraft:block/stripped_bamboo_block_top",
+  "side": "minecraft:block/stripped_bamboo_block"
+ }
+}

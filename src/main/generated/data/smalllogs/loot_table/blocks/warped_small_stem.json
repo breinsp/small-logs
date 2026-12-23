@@ -1,0 +1,90 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:warped_small_stem",
+     "properties": {
+      "log_0": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:warped_small_stem"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:warped_small_stem",
+     "properties": {
+      "log_1": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:warped_small_stem"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:warped_small_stem",
+     "properties": {
+      "log_2": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:warped_small_stem"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:warped_small_stem",
+     "properties": {
+      "log_3": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:warped_small_stem"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "smalllogs:blocks/warped_small_stem"
+}

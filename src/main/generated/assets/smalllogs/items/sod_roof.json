@@ -1,0 +1,29 @@
+{
+ "model": {
+  "type": "minecraft:composite",
+  "models": [
+   {
+    "type": "minecraft:model",
+    "model": "smalllogs:block/sod_roof",
+    "tints": [
+     {
+      "type": "minecraft:grass",
+      "downfall": 1.0,
+      "temperature": 0.5
+     }
+    ]
+   },
+   {
+    "type": "minecraft:model",
+    "model": "smalllogs:block/sod_roof_tufts_0",
+    "tints": [
+     {
+      "type": "minecraft:grass",
+      "downfall": 1.0,
+      "temperature": 0.5
+     }
+    ]
+   }
+  ]
+ }
+}

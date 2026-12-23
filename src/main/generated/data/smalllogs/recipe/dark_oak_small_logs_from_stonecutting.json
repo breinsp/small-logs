@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": "minecraft:dark_oak_log",
+ "result": {
+  "count": 1,
+  "id": "smalllogs:dark_oak_small_logs"
+ }
+}

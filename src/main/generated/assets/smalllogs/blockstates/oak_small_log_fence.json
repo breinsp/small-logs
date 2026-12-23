@@ -1,0 +1,70 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "up": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/oak_small_log_fence_post"
+   }
+  },
+  {
+   "when": {
+    "up": "true",
+    "north": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/oak_small_log_fence_side"
+   }
+  },
+  {
+   "when": {
+    "up": "true",
+    "east": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/oak_small_log_fence_side",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "up": "true",
+    "south": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/oak_small_log_fence_side",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "up": "true",
+    "west": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/oak_small_log_fence_side",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "up": "false",
+    "north": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/oak_small_log_fence_straight"
+   }
+  },
+  {
+   "when": {
+    "up": "false",
+    "east": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/oak_small_log_fence_straight",
+    "y": 90
+   }
+  }
+ ]
+}

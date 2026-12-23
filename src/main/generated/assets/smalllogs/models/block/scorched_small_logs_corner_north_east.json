@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_logs_corner_north_east",
+ "textures": {
+  "end": "graveyard:block/scorched_log_top",
+  "side": "graveyard:block/scorched_log"
+ }
+}

@@ -1,27 +1,19 @@
-"""Compile the Small Logs mod (mods/smalllogs) into mods/smalllogs/build/smalllogs.jar.
+"""Write every generated resource of the mod into src/main/generated.
 
-The Java code registers the blocks; this script generates everything else into the jar: block
-states, block and item models, names, recipes, loot tables and tags. The models use vanilla
-textures (each wood's own log textures; spruce logs and grass for the sod roof), so the blocks
-follow whatever resource pack is in use.
+The Java code registers the blocks; this script writes everything else: block states, block and item
+models, names, recipes, loot tables and tags. The models use vanilla textures (each wood's own log
+textures; spruce logs and grass for the sod roof), so the blocks follow whatever resource pack is in
+use.
 
-Run tools/build_zshim.py once before this (it downloads the server libraries, the Fabric loader
-and a JDK 25 that this script reuses), and tools/build_pack.py build (it downloads Fabric API).
-The client jar (the grass tint is client code) is downloaded here.
+The output is committed, so building the mod does not need Python. Run this after changing it:
 
-  python tools/build_smalllogs.py
+  python tools/generate_resources.py
 """
-import glob, json, math, os, random, shutil, subprocess, sys, tomllib, zipfile
+import json, math, os, random, shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE = os.path.join(ROOT, ".cache")
-SRC = os.path.join(ROOT, "mods", "smalllogs")
+OUT = os.path.join(ROOT, "src", "main", "generated")
 MOD = "smalllogs"
-FABRIC_MODULES = ("fabric-api-base", "fabric-content-registries-v0", "fabric-creative-tab-api-v1",
-                  "fabric-rendering-v1")
-
-sys.path.insert(0, os.path.join(ROOT, "tools"))
-import build_zshim  # noqa: E402  (shared helpers: find_jdk, download, get_json)
 
 # name, kind, log, stripped log (None: there is none), display name, mod that adds the log (None:
 # vanilla). Keep in step with WOODS in SmallLogs.java.
@@ -782,59 +774,16 @@ def generated_files():
     return files
 
 
-def fabric_modules():
-    """Unpack the Fabric API modules the mod compiles against from the pack's Fabric API jar."""
-    with open(os.path.join(ROOT, "pack", "lock.json"), encoding="utf-8") as f:
-        entry = json.load(f)["files"]["fabric-api"]
-    jar = glob.glob(os.path.join(CACHE, "downloads", "*" + entry["filename"]))
-    if not jar:
-        raise SystemExit("Fabric API is not downloaded yet: run python tools/build_pack.py build first")
-    out = os.path.join(CACHE, MOD, "fabric-" + entry["version"].replace("+", "_"))
-    have = [os.path.basename(p) for p in glob.glob(os.path.join(out, "*.jar"))]
-    if not all(any(n.startswith(m) for n in have) for m in FABRIC_MODULES):
-        os.makedirs(out, exist_ok=True)
-        with zipfile.ZipFile(jar[0]) as z:
-            for name in z.namelist():
-                if name.endswith(".jar") and os.path.basename(name).startswith(FABRIC_MODULES):
-                    with open(os.path.join(out, os.path.basename(name)), "wb") as f:
-                        f.write(z.read(name))
-    return sorted(glob.glob(os.path.join(out, "*.jar")))
-
-
 def main():
-    with open(os.path.join(ROOT, "pack", "manifest.toml"), "rb") as f:
-        pack = tomllib.load(f)["pack"]
-    mc = pack["minecraft"]
-    libs = os.path.join(CACHE, "minecraft", mc, "unpacked")
-    loader = os.path.join(CACHE, "fabric", f"fabric-loader-{pack['fabric_loader']}.jar")
-    if not os.path.isdir(libs) or not os.path.exists(loader):
-        raise SystemExit("Minecraft is not downloaded yet: run python tools/build_zshim.py first")
-    # The client jar instead of the server's: the grass tint (SmallLogsClient) is client code.
-    manifest = build_zshim.get_json("https://piston-meta.mojang.com/mc/game/version_manifest_v2.json")
-    meta = build_zshim.get_json(next(v["url"] for v in manifest["versions"] if v["id"] == mc))
-    client = build_zshim.download(meta["downloads"]["client"]["url"], os.path.join(CACHE, "minecraft", mc, "client.jar"))
-    libraries = [p for p in glob.glob(os.path.join(libs, "**", "*.jar"), recursive=True)
-                 if os.sep + "versions" + os.sep not in p]
-    classpath = os.pathsep.join([client] + libraries + [loader] + fabric_modules())
-
-    jdk = build_zshim.find_jdk()
-    exe = ".exe" if os.name == "nt" else ""
-    build = os.path.join(SRC, "build")
-    shutil.rmtree(build, ignore_errors=True)
-    classes = os.path.join(build, "classes")
-    os.makedirs(classes, exist_ok=True)  # the folder itself may be in use (a shell inside it); it is empty now
-    sources = glob.glob(os.path.join(SRC, "src", "**", "*.java"), recursive=True)
-    subprocess.run([os.path.join(jdk, "javac" + exe), "-nowarn", "--release", "25", "-d", classes, "-cp", classpath, *sources], check=True)
-    shutil.copy(os.path.join(SRC, "resources", "fabric.mod.json"), classes)
-    for path, content in generated_files().items():
-        dest = os.path.join(classes, path)
+    shutil.rmtree(OUT, ignore_errors=True)
+    files = generated_files()
+    for path, content in files.items():
+        dest = os.path.join(OUT, path)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, "w", encoding="utf-8", newline="\n") as f:
             json.dump(content, f, indent=1)
             f.write("\n")
-    out = os.path.join(build, MOD + ".jar")
-    subprocess.run([os.path.join(jdk, "jar" + exe), "--create", "--file", out, "-C", classes, "."], check=True)
-    print("built", out)
+    print(f"wrote {len(files)} files to {OUT}")
 
 
 if __name__ == "__main__":

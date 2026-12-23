@@ -1,0 +1,7 @@
+{
+ "parent": "smalllogs:block/template_small_logs_end_z_north_west",
+ "textures": {
+  "end": "minecraft:block/stripped_dark_oak_log_top",
+  "side": "minecraft:block/stripped_dark_oak_log"
+ }
+}

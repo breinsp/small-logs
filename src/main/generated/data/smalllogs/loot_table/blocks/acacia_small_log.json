@@ -1,0 +1,90 @@
+{
+ "type": "minecraft:block",
+ "pools": [
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:acacia_small_log",
+     "properties": {
+      "log_0": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:acacia_small_log"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:acacia_small_log",
+     "properties": {
+      "log_1": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:acacia_small_log"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:acacia_small_log",
+     "properties": {
+      "log_2": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:acacia_small_log"
+    }
+   ]
+  },
+  {
+   "rolls": 1.0,
+   "conditions": [
+    {
+     "condition": "minecraft:block_state_property",
+     "block": "smalllogs:acacia_small_log",
+     "properties": {
+      "log_3": "true"
+     }
+    },
+    {
+     "condition": "minecraft:survives_explosion"
+    }
+   ],
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "smalllogs:acacia_small_log"
+    }
+   ]
+  }
+ ],
+ "random_sequence": "smalllogs:blocks/acacia_small_log"
+}

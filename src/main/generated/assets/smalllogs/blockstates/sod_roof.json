@@ -1,0 +1,140 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "axis": "z",
+    "low_end": "false",
+    "high_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof"
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "axis": "z",
+      "low_end": "true"
+     },
+     {
+      "axis": "z",
+      "high_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_gable"
+   }
+  },
+  {
+   "when": {
+    "axis": "z"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_tufts_0"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_1"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_2"
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_3"
+    }
+   ]
+  },
+  {
+   "when": {
+    "axis": "z",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_left"
+   }
+  },
+  {
+   "when": {
+    "axis": "z",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_right"
+   }
+  },
+  {
+   "when": {
+    "axis": "x",
+    "low_end": "false",
+    "high_end": "false"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "OR": [
+     {
+      "axis": "x",
+      "low_end": "true"
+     },
+     {
+      "axis": "x",
+      "high_end": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_gable",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "axis": "x"
+   },
+   "apply": [
+    {
+     "model": "smalllogs:block/sod_roof_tufts_0",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_1",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_2",
+     "y": 90
+    },
+    {
+     "model": "smalllogs:block/sod_roof_tufts_3",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "when": {
+    "axis": "x",
+    "low_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_right",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "axis": "x",
+    "high_end": "true"
+   },
+   "apply": {
+    "model": "smalllogs:block/sod_roof_end_left",
+    "y": 90
+   }
+  }
+ ]
+}
