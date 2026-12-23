@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/day.webp" alt="A log cabin of small spruce logs with a sod roof, a porch and a log fence, in a taiga">
+  <img src="docs/images/day.webp" alt="A small hut of spruce logs with a sod roof and a log fence, in a taiga">
 </p>
 
 <h1 align="center">Small Logs</h1>

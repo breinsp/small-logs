@@ -17,7 +17,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 
 /**
- * Takes the pictures of the README and the web page in a real game: builds a cabin in a taiga and a few
+ * Takes the pictures of the README and the web page in a real game: builds a hut in a taiga and a few
  * close-ups, and photographs them. ./gradlew runClientGameTest writes them to build/run/clientGameTest/screenshots,
  * tools/pictures.py turns them into the files in docs/images. To take only some of them:
  * -Pshots=day,corner
@@ -76,7 +76,7 @@ public class Screenshots implements FabricClientGameTest {
     }
 
     private void cabin() {
-        if (!wanted("day", "evening", "night", "porch", "roof", "woodpile")) {
+        if (!wanted("day", "evening", "night", "front", "roof")) {
             return;
         }
         stage(s -> {
@@ -84,17 +84,16 @@ public class Screenshots implements FabricClientGameTest {
             Cabin.build(s);
             Cabin.yard(s);
         }, s -> s.sow(-14, -4, 16, 28));
-        animal("chicken", 1.8, 15.2, 40);
-        animal("chicken", 6.4, 13.4, -70);
-        animal("chicken", 8.6, 16.6, 120);
+        animal("chicken", 1.8, 13.2, 40);
+        animal("chicken", 6.4, 11.4, -70);
+        animal("chicken", 8.6, 14.6, 120);
         context.waitTicks(20);
         // the same picture at three times of the day
-        shot("day", -5.2, 4.3, 24.6, 4.9, 3.1, 7, 50, DAY);
-        shot("evening", -5.2, 4.3, 24.6, 4.9, 3.1, 7, 50, EVENING);
-        shot("night", -5.2, 4.3, 24.6, 4.9, 3.1, 7, 50, NIGHT);
-        shot("porch", 9.3, 2.4, 21.3, 4.2, 3.0, 8, 55, NIGHT);
-        shot("roof", 13.5, 8.2, 13.5, 6, 4.6, 6.5, 45, DAY);
-        shot("woodpile", -4.6, 2.0, 8.6, -0.4, 0.8, 4, 45, DAY);
+        shot("day", -5.4, 4.5, 22.7, 3.9, 2.9, 5, 50, DAY);
+        shot("evening", -5.4, 4.5, 22.7, 3.9, 2.9, 5, 50, EVENING);
+        shot("night", -5.4, 4.5, 22.7, 3.9, 2.9, 5, 50, NIGHT);
+        shot("front", 7.7, 2.6, 18.6, 7.7, 3.3, 8.5, 55, NIGHT);
+        shot("roof", 13.5, 9.0, 13.5, 4.6, 4.6, 4.4, 45, DAY);
     }
 
     private void details() {

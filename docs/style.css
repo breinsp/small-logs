@@ -104,9 +104,9 @@ main { max-width: 78rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 3rem); }
 .arrow { width: 30px; height: 22px; background: #8b8b8b; clip-path: polygon(0 36%, 55% 36%, 55% 0, 100% 50%, 55% 100%, 55% 64%, 0 64%); }
 .cut .tool { width: 56px; height: 56px; }
 
-/* --- the porch at night --- */
-.porch { position: relative; background: var(--night); color: #f3ede2; }
-.porch > img { width: 100%; }
+/* --- the front at night --- */
+.front { position: relative; background: var(--night); color: #f3ede2; }
+.front > img { width: 100%; }
 .install { padding: 2rem clamp(1.25rem, 5vw, 5rem) 3rem; }
 .install ol { margin: 0 0 1.25em; padding-left: 1.3em; }
 .install li { margin-bottom: .4em; }
@@ -115,8 +115,8 @@ main { max-width: 78rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 3rem); }
 .install .button:hover { background: #ffc673; }
 .install code { font-size: .95em; }
 @media (min-width: 62rem) {
-  .porch > img { height: min(56.25vw, 100vh); object-fit: cover; object-position: 0 60%; }
-  .porch::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 52%, rgb(8 9 14 / .9) 74%); }
+  .front > img { height: min(56.25vw, 100vh); object-fit: cover; object-position: 0 60%; }
+  .front::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 52%, rgb(8 9 14 / .9) 74%); }
   .install { position: absolute; z-index: 1; top: 50%; right: clamp(2rem, 5vw, 5rem); width: 25rem; padding: 0; transform: translateY(-50%); }
 }
 
